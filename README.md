@@ -1,7 +1,6 @@
 # EXP-8-THRESHOLDING
-## Date: 17/08/2026
-## Developed By: Joel John Jobinse
-## Reg No.: 212223240062
+## Developed By: SREE GOVIND SA
+## Reg No.: 212224240159
 ## Aim
 To segment the image using global thresholding, adaptive thresholding and Otsu's thresholding using python and OpenCV.
 
