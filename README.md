@@ -76,7 +76,6 @@ plt.show()
 ```
 ## Output
 
-<img width="610" height="404" alt="image" src="https://github.com/user-attachments/assets/d7e3bf66-6b2e-4df6-9212-4767b74507ee" />
 
 
 ## Result
